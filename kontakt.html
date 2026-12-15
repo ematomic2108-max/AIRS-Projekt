@@ -102,6 +102,31 @@
 
                     </fieldset>
 
+                          <label for="boja">Boja kartice recenzije:</label>
+                    <input type="color" id="boja" name="boja" value="#f0f0">
+
+                    <label for="slika">Slika jela:</label>
+                    <input type="file" id="slika" name="slika" accept="image/*">
+
+                    <label for="komentar">Komentar:</label>
+                    <textarea id="komentar" name="komentar" rows="4" required></textarea>
+
+                    <input type="checkbox" id="preporuka" name="preporuka">
+                    <label for="preporuka">Preporučio/la bih restoran</label>
+
+                    <p id="poruka-recenzija" class="poruka"></p>
+                    <button type="submit" id="gumb-posalji">Pošalji recenziju</button>
+                </form>
+            </section>
+        
+    </main>
+
+    <footer>
+        <p>&copy;2026 Osteria Monte. Sva prava pridržana.</p>
+        <p><a href="https://www.tripadvisor.com" target="_blank" rel="noopener noreferrer">Posjetite nas na Tripadvisoru</a></p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
                    
 
    
