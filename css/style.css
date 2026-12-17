@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=playfair+display:wght@400;700&display=swap");
+
+<!-- OSNOVNO-->
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family: 'Playfair Display', sans-serif;
+    font-size:16px;
+    color:#3b2a20;
+    background-color:#fbf5e9;
+    line-height:1.6;
+    animation: ucitavanje 1s ease; /*Dodano za animaciju učitavanja*/
+
+}
+
+h1, h2,h3{
+    font-family: 'Playfair Display', serif;
+    color:#8b2c1f;
+}
+
+h2{
+    text-align:center;
+    padding-bottom:8px;
+    border-bottom:4px solid;
+    /*gradijent*/
+    border-image: linear-gradient(to right, #8b2c1f, #e0b04a) 1;
+}
+
